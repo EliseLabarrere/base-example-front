@@ -1,0 +1,42 @@
+.group-card {
+    @apply gap-6;
+
+    &-grid {
+        @apply grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3;
+    }
+
+    &-col {
+        @apply flex flex-col items-stretch;
+    }
+}
+
+.card {
+    @apply p-6 rounded-xl;
+    @apply flex flex-col items-stretch gap-4;
+    @apply bg-white;
+    @apply overflow-hidden;
+
+    &:has(.card__bottom) {
+        @apply gap-0;
+        @apply p-0;
+    }
+
+    &__main {
+        @apply p-6;
+    }
+
+    &__bottom {
+        @apply p-6;
+        @apply bg-blue-gradient;
+        @apply flex flex-row justify-around items-center;
+        
+        span {
+            @apply cursor-pointer;
+        }
+    }
+    &--add {
+        div {
+            @apply border border-secondary-grey border-dashed rounded-lg border-2 flex justify-center items-center h-full p-6;
+        }
+    }
+}

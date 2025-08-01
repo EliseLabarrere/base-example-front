@@ -1,0 +1,6 @@
+@use './00-base/all'as base; // Styles fondamentaux (variables, mixins, reset...)
+@use './01-layouts/all'as layouts; // Structure générale du site (grid, flexbox, containers...) 
+@use './02-components/all'as components; // Composants réutilisables (header, buttons, cards...) 
+@use './03-utilities/all'as utilities; // Classes utilitaires (helpers, animations, spacing...)
+@use './04-pages/all'as pages; // Styles spécifiques aux pages (home, about, contact...)
+@use './05-vendors/all'as vendors; // Librairies externes (Bootstrap, normalize.css...)

@@ -1,0 +1,20 @@
+<svg width="796" height="796" viewBox="0 0 796 796" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="796" height="796" rx="140" fill="url(#paint0_linear_2_545)"/>
+<mask id="mask0_2_545" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="796" height="796">
+<rect width="796" height="796" rx="140" fill="url(#paint1_linear_2_545)"/>
+</mask>
+<g mask="url(#mask0_2_545)">
+<path d="M486.5 376V796H394.5V467.5L65 797L0.5 732.5L330 403H0V312H422.5L486.5 376Z" fill="#C4E0AB"/>
+<path d="M461 270V-150H553V178.5L882.5 -151L947 -86.5L617.5 243H947.5V334H525L461 270Z" fill="#C4E0AB"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2_545" x1="0" y1="398" x2="796" y2="398" gradientUnits="userSpaceOnUse">
+<stop stop-color="#202A35"/>
+<stop offset="1" stop-color="#243154"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2_545" x1="0" y1="398" x2="796" y2="398" gradientUnits="userSpaceOnUse">
+<stop stop-color="#202A35"/>
+<stop offset="1" stop-color="#243154"/>
+</linearGradient>
+</defs>
+</svg>

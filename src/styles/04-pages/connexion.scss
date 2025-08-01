@@ -1,0 +1,24 @@
+.connexion {
+    @apply h-full w-full;
+    @apply flex flex-row justify-between items-stretch;
+
+    // @apply p-0;
+    @apply bg-blue-gradient;
+    > .conn {
+        width: 40%;
+        @apply p-16 rounded-xl;
+        @apply flex flex-col justify-center items-center gap-12; 
+        @apply bg-white;
+    }
+    > .big-logo {
+        @apply p-16 rounded-xl;
+        @apply flex flex-col justify-center items-center;
+        @apply text-white;
+        a {
+            @apply flex flex-col justify-center items-center gap-12;
+        }
+        img {
+            width: 40%;
+        }
+    }
+}

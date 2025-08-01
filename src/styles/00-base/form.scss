@@ -1,0 +1,61 @@
+form,
+.form {
+    @apply w-full;
+    @apply flex flex-col justify-stretch items-start gap-6;
+}
+
+.label-field {
+    @apply w-full;
+    @apply flex flex-col items-stretch gap-2;
+}
+
+.checkbox-label {
+    @apply flex flex-row items-center gap-2;
+    @apply mt-2;
+}
+
+label {
+    @apply text-sm;
+}
+
+input,
+select {
+    background-color: #f2f2f2;
+    @apply px-3 py-2 rounded-sm;
+    // @apply bg-secondary-lightgrey;
+
+    &::selection {
+        background-color: cyan;
+    }
+
+}
+
+.error-msg {
+    @apply text-tertiary-red;
+}
+
+table {
+    width: fit-content;
+
+    thead {
+        height: 40px;
+        @apply bg-blue-gradient text-white;
+    }
+
+    tbody {
+        tr:nth-child(odd) input {
+            background-color: white;
+        }
+
+        input {
+            width: 256px;
+        }
+
+        input:disabled {
+            -webkit-appearance: none;
+            -moz-appearance: textfield;
+            @apply text-secondary-grey
+        }
+    }
+
+}

@@ -1,0 +1,154 @@
+.btn {
+    transform: translate3d(0, 0, 0);
+
+    @apply px-4 py-2 rounded-sm border border-transparent;
+    @apply font-bold;
+    @apply overflow-hidden;
+
+    &:after {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+        height: 100%;
+        background: #FFF;
+        pointer-events: none;
+        transform: translate3d(0, 45px, 0);
+        transition: all 0.3s 0s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+    }
+
+    &:hover {
+        &:after {
+            transform: translate3d(0, 0, 0);
+        }
+    }
+
+    &--primary-darkblue {
+        @apply bg-primary-darkblue text-white border-primary-darkblue;
+
+        &:hover {
+            @apply text-primary-darkblue;
+        }
+
+        &-revert {
+            @apply bg-white text-primary-darkblue border-primary-darkblue;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-primary-darkblue;
+            }
+        }
+    }
+
+    &--primary-green {
+        @apply bg-primary-green text-primary-darkblue border-primary-green;
+
+        &:hover {
+            @apply text-primary-green;
+        }
+
+        &-revert {
+            @apply bg-white text-primary-green border-primary-green;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-primary-green;
+            }
+        }
+    }
+
+    &--primary-blue {
+        @apply bg-primary-blue text-white border-primary-blue;
+
+        &:hover {
+            @apply text-primary-blue;
+        }
+
+        &-revert {
+            @apply bg-white text-primary-blue border-primary-blue;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-primary-blue;
+            }
+        }
+    }
+
+    &--secondary-blue {
+        @apply bg-secondary-blue text-white border-secondary-blue;
+
+        &:hover {
+            @apply text-secondary-blue;
+        }
+
+        &-revert {
+            @apply bg-white text-secondary-blue border-secondary-blue;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-secondary-blue;
+            }
+        }
+    }
+
+    &--secondary-lightblue {
+        @apply bg-secondary-lightblue text-white border-secondary-lightblue;
+
+        &:hover {
+            @apply text-secondary-lightblue;
+        }
+
+        &-revert {
+            @apply bg-white text-secondary-lightblue border-secondary-lightblue;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-secondary-lightblue;
+            }
+        }
+    }
+
+    &--blue-gradient {
+        @apply bg-blue-gradient text-white border-transparent;
+
+        &:hover {
+            @apply text-primary-darkblue;
+        }
+
+        &-revert {
+            @apply bg-white text-primary-darkblue border-primary-darkblue;
+
+            &:hover {
+                @apply text-white;
+            }
+
+            &::after {
+                @apply bg-primary-darkblue;
+            }
+        }
+    }
+
+    &--form {
+        width: 70%;
+        margin: 32px 15% 0 15%;
+    }
+}

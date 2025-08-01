@@ -1,0 +1,17 @@
+.Toastify {
+    &__toast-body > div {
+        @apply flex flex-col gap-2;
+    }
+    &__group-btn {
+        @apply flex flex-row justify-center gap-3;
+    }
+    .btn-add, .btn-rm {
+        @apply px-3 py-1 rounded-sm;
+    }
+    .btn-add {
+        @apply bg-primary-green text-primary-darkblue;
+    }
+    .btn-rm {
+        @apply bg-tertiary-red text-white;
+    }
+}

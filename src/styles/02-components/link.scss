@@ -1,0 +1,10 @@
+.link {
+    @apply text-secondary-blue;
+    &:hover {
+        @apply underline;
+    }
+
+    &--white {
+        @apply text-white
+    }
+}

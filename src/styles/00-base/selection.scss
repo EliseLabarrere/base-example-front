@@ -1,0 +1,17 @@
+::-moz-selection {
+    @apply bg-primary-green text-primary-darkblue;
+}
+
+::selection {
+    @apply bg-primary-green text-primary-darkblue;
+}
+
+input {
+    ::-moz-selection {
+        @apply bg-secondary-blue text-white;
+    }
+    
+    ::selection {
+        @apply bg-secondary-blue text-white;
+    }
+}

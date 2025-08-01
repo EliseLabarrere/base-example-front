@@ -1,0 +1,6 @@
+.clickable {
+    @apply cursor-pointer transition-all;
+    &:hover {
+        @apply scale-95;
+    }
+}

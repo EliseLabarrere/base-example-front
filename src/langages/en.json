@@ -1,0 +1,73 @@
+{
+    "common": {
+        "slogan": "Invest smart with BaseExample",
+        "field": {
+            "email": "Email",
+            "password": "Password",
+            "firstname": "First name",
+            "lastname": "Last name"
+        },
+        "button": {
+            "submit": "Submit",
+            "submitting": "Submitting"
+        },
+        "link": {
+            "notRegistered": "Not yet registered?",
+            "alreadyRegistered": "Already registered?"
+        }
+    },
+    "login": {
+        "title": "Login",
+        "success": "Successfully logged in!",
+        "error": {
+            "invalidEmail": "Invalid email address",
+            "emailRequired": "Email is required",
+            "emailMax": "Email must be less than 255 characters",
+            "passwordRequired": "Password is required",
+            "passwordMin": "Password must be at least 8 characters",
+            "passwordMax": "Password must be less than 255 characters",
+            "failed": "Login failed. Please check your credentials."
+        }
+    },
+    "register": {
+        "title": "Create account",
+        "success": "Account successfully created!",
+        "error": {
+            "firstnameRequired": "First name is required",
+            "lastnameRequired": "Last name is required",
+            "invalidEmail": "Invalid email address",
+            "emailRequired": "Email is required",
+            "passwordRequired": "Password is required",
+            "passwordMin": "Password must be at least 8 characters",
+            "failed": "Registration failed"
+        }
+    },
+    "account": {
+        "title": "My account",
+        "success": {
+            "profileUpdated": "Profile updated successfully"
+        },
+        "error": {
+            "profileUpdateFailed": "Error updating profile",
+            "emailInvalid": "Invalid email address",
+            "emailRequired": "Email is required",
+            "firstName": "First name is required",
+            "lastName": "Last name is required"
+        }
+    },
+    "disconnected": {
+        "title": "Oops...",
+        "description": "You have been disconnected, please reconnect"
+    },
+    "header": {
+        "link": {
+            "login": "Login",
+            "register": "Register",
+            "myCostSheets": "My Sheets"
+        },
+        "language": {
+            "fr": "French",
+            "en": "English"
+        }
+    }
+}

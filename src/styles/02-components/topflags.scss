@@ -1,0 +1,29 @@
+.topflags {
+    @apply relative;
+
+    &__top {
+        @apply flex items-center gap-3 px-2 py-1;
+
+        &-img {
+            @apply w-6 h-6;
+        }
+
+        &-icon {
+            @apply text-sm transition-transform duration-200;
+        }
+    }
+
+    &__bottom {
+        @apply absolute top-full right-0 mt-2 bg-white shadow-md rounded p-2 z-50;
+
+        &-button {
+            @apply flex items-center gap-2 hover:bg-gray-100 px-2 py-1 rounded w-max;
+            &-icon {
+                @apply w-6 h-6;
+            }
+            &-text {
+                @apply text-sm text-black;
+            }
+        }
+    }
+}
