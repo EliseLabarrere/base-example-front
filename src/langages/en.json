@@ -62,8 +62,7 @@
     "header": {
         "link": {
             "login": "Login",
-            "register": "Register",
-            "myCostSheets": "My Sheets"
+            "register": "Register"
         },
         "language": {
             "fr": "French",

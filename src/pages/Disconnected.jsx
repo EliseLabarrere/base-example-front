@@ -3,7 +3,7 @@ import { AuthContext } from "../context/AuthContext.jsx";
 import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
-export default function CostSheet() {
+export default function Disconnected() {
     const { logout } = useContext(AuthContext);
     const { id } = useParams();
     const { t } = useTranslation();

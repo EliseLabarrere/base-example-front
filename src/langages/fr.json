@@ -62,8 +62,7 @@
     "header": {
         "link": {
             "login": "Connexion",
-            "register": "Créer un compte",
-            "myCostSheets": "Mes fiches"
+            "register": "Créer un compte"
         },
         "language": {
             "fr": "Français",

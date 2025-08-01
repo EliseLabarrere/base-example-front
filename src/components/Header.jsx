@@ -5,6 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faRightFromBracket } from "@fortawesome/free-solid-svg-icons";
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
+import { WEBSITE_NAME } from './config';
 
 function Header() {
     const { user, logout } = useContext(AuthContext);
@@ -23,7 +24,7 @@ function Header() {
     return (
         <header className='top-bar'>
             <Link to={'/'} className={isActive('/')}>
-                <img className="top-bar__logo" src="/src/assets/logo.svg" alt="Logo BaseExample" />
+                <img className="top-bar__logo" src="/src/assets/logo.svg" alt={`Logo ${WEBSITE_NAME}`} />
             </Link>
             {isAuthenticated ? (
                 <nav className='top-bar__menu'>

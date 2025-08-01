@@ -6,6 +6,7 @@ import axiosInstance from '../helpers/AxiosInstance.jsx';
 import { AuthContext } from "../context/AuthContext.jsx";
 import { toast } from 'react-toastify';
 import { useTranslation } from 'react-i18next';
+import { WEBSITE_NAME } from './config';
 
 function Account() {
     const { token } = useContext(AuthContext);
@@ -17,7 +18,7 @@ function Account() {
         <main className="connexion">
             <section className='big-logo'>
                 <Link to={'/'}>
-                    <img className="top-bar__logo" src="/src/assets/logo-white.svg" alt="Logo BaseExample" />
+                    <img className="top-bar__logo" src="/src/assets/logo-white.svg" alt={`Logo ${WEBSITE_NAME}`} />
                     <p className='link link--white'>{t('common.slogan')}</p>
                 </Link>
             </section>

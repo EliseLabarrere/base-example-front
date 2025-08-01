@@ -1,0 +1,1 @@
+export const WEBSITE_NAME = import.meta.env.WEBSITE_NAME;

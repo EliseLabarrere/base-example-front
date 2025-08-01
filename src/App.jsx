@@ -3,6 +3,7 @@ import { useEffect, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { setNavigate, setLogout } from './helpers/AxiosInstance';
 import { AuthContext } from './context/AuthContext';
+import { WEBSITE_NAME } from './config';
 
 // Use toastify
 import { ToastContainer } from 'react-toastify';
